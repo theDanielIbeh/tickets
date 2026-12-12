@@ -6,7 +6,7 @@ services:
   postgres:
     image: postgres
     environment:
-      POSTGRES_USER: tickets
-      POSTGRES_PASSWORD: tickets
+      POSTGRES_USER: pluralsight
+      POSTGRES_PASSWORD: pluralsight
     ports:
       - "5432:5432"
