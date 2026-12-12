@@ -1,8 +1,8 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/tickets
-    username: tickets
-    password: tickets
+    url: jdbc:postgresql://localhost:5432/pluralsight
+    username: pluralsight
+    password: pluralsight
   jpa:
     hibernate:
       ddl-auto: none
