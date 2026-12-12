@@ -1,12 +1,12 @@
-GET localhost:8080/organisers
+GET http://localhost:8080/organisers
 ###
-GET localhost:8080/events?organiserId=101
+GET http://localhost:8080/events?organiserId=101
 ###
-GET localhost:8080/events/501
+GET http://localhost:8080/events/501
 ###
-POST localhost:8080/registrations
+POST http://localhost:8080/registrations
 Content-Type: application/json
 
 {"productId":  801, "attendeeName":  "Jasper de Jong"}
 ###
-GET localhost:8080/registrations/801
+GET http://localhost:8080/registrations/801
